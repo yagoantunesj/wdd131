@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+header,
+footer {
+    background-color: #2C042C;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    display: grid;
+    gap: 5px;
+    width: 400px;
+    margin: 0 auto;
+    padding: 1rem;
+    border: 1px solid rgb(0 0 0 / 0.1);
+    border-radius: 0.5rem;
+    background-color: #D5CDD5;
+}
+
+input,
+select,
+button,
+textarea {
+    padding: 0.8rem 10px;
+    border-radius: 5px;
+    border: 1px solid rgb(0 0 0 / 0.1);
+}
+
+label {
+    font-weight: bold;
+    margin-top: 15px;
+
+}
+
+.avaliacao label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 17px;
+    gap: 5px;
+    margin: 0;
+}
+
+.avaliacao {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.avaliacao input[type="radio"] {
+    width: 30px;
+    height: 30px;
+    margin: 0;
+}
+
+.recursos {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.recursos div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.recursos label {
+    margin-top: 0;
+}
+
+.recursos input[type="checkbox"] {
+    width: 30px;
+    height: 30px;
+    margin: 0;
+}
+
+textarea {
+    height: 100px;
+}
+
+.optional {
+    color: #4d33e4;
+}
+
+button {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+button:hover {
+    background-color: #2C042C;
+    color: aliceblue;
+}

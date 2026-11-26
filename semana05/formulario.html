@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario de avaliação de produto">
+    <meta name="author" content="Yago Antunes Jorge">
+    <title>Wdd131 - Formulario</title>
+    <link rel="stylesheet" href="estilos/formulario.css">
+    <script src="scripts/formulario.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Avaliação do Produto</h1>
+    </header>
+    <main>
+        <form action="avaliacao.html" method="get">
+
+            <label for="nome-produto">Nome do Produto...</label>
+            <select name="nome-produto" id="nome-produto">
+                <option value="" selected disabled>Selecione um produto...</option>
+            </select>
+
+
+            <label for="classificacao">Classificação Geral</label>
+            <div class="avaliacao">
+                <label>
+                    ☆
+                    <input type="radio" name="avaliacao" id="av1" value="1" required>
+                </label>
+                <label>
+                    ☆☆
+                    <input type="radio" name="avaliacao" id="av2" value="2" required>
+                </label>
+                <label>
+                    ☆☆☆
+                    <input type="radio" name="avaliacao" id="av3" value="3" required>
+                </label>
+                <label>
+                    ☆☆☆☆
+                    <input type="radio" name="avaliacao" id="av4" value="4" required>
+                </label>
+                <label>
+                    ☆☆☆☆☆
+                    <input type="radio" name="avaliacao" id="av5" value="5" required>
+                </label>
+            </div>
+
+            <label for="data-instalacao">Data de Instalação</label>
+            <input type="date" name="data-instalacao" id="dt1" required>
+
+            <label for="">Quais recursos você achou úteis no produto?</label>
+            <p>(Marque todos que se aplicam)</p>
+            <div class="recursos">
+                <div>
+                    <input type="checkbox" name="chk1" id="chk1">
+                    <label for="chk1">Durabilidade</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" name="chk2" id="chk2">
+                    <label for="chk2">Facilidade de Uso</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" name="chk3" id="chk3">
+                    <label for="chk3">Desempenho</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" name="chk4" id="chk4">
+                    <label for="chk4">Design</label>
+                </div>
+            </div>
+
+            <label for="">Avaliação Escrita <span class="optional">(Optional)</span></label>
+            <textarea name="av1" id="av1"></textarea>
+
+            <label for="">Nome do Usuário <span class="optional">(Optional)</span></label>
+            <input type="text" name="n1" id="n1">
+
+            <button type="submit">Publicar Avaliação</button>
+
+
+
+
+
+        </form>
+    </main>
+    <footer>
+        <p>&copy;<span id="anoatual"></span> - Yago Antunes Jorge | Brasil</p>
+        <p id="ultimaModificacao"></p>
+    </footer>
+</body>
+
+</html>
