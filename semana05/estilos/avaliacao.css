@@ -14,10 +14,11 @@ body div {
     background-color: white;
     padding: 40px;
     border-radius: 10px;
+    border: 1px dashed #2C042C;
 }
 
 h1 {
-    color: #2e8b57;
+    color: #2C042C;
 }
 
 p {
