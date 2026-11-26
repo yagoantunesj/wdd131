@@ -38,3 +38,15 @@ const produtos = [
         classificacaomedia: 5.0
     }
 ];
+
+const selectProduto = document.querySelector("#nome-produto");
+
+produtos.forEach((produto) => {
+    const option = document.createElement("option");
+
+    option.textContent = produto.nome;
+    option.value = produto.id;
+
+    selectProduto.appendChild(option);
+});
+
