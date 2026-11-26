@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Formulario de avaliação de produto">
+    <meta name="description" content="Pagina com formulario de avaliação de produtos com classificacao">
     <meta name="author" content="Yago Antunes Jorge">
     <title>Wdd131 - Formulario</title>
     <link rel="stylesheet" href="estilos/formulario.css">
@@ -19,37 +19,40 @@
         <form action="avaliacao.html" method="get">
 
             <label for="nome-produto">Nome do Produto...</label>
-            <select name="nome-produto" id="nome-produto">
+            <select name="nome-produto" id="nome-produto" required>
                 <option value="" selected disabled>Selecione um produto...</option>
             </select>
 
 
-            <label for="classificacao">Classificação Geral</label>
+            <label>Classificação Geral</label>
             <div class="avaliacao">
-                <label>
+                <label for="cl1">
                     ☆
-                    <input type="radio" name="avaliacao" id="av1" value="1" required>
+                    <input type="radio" name="classificacao" id="cl1" value="1" required>
                 </label>
-                <label>
+
+                <label for="cl2">
                     ☆☆
-                    <input type="radio" name="avaliacao" id="av2" value="2" required>
+                    <input type="radio" name="classificacao" id="cl2" value="2" required>
                 </label>
-                <label>
+
+                <label for="cl3">
                     ☆☆☆
-                    <input type="radio" name="avaliacao" id="av3" value="3" required>
+                    <input type="radio" name="classificacao" id="cl3" value="3" required>
                 </label>
-                <label>
+
+                <label for="cl4">
                     ☆☆☆☆
-                    <input type="radio" name="avaliacao" id="av4" value="4" required>
+                    <input type="radio" name="classificacao" id="cl4" value="4" required>
                 </label>
-                <label>
+
+                <label for="cl5">
                     ☆☆☆☆☆
-                    <input type="radio" name="avaliacao" id="av5" value="5" required>
+                    <input type="radio" name="classificacao" id="cl5" value="5" required>
                 </label>
             </div>
-
-            <label for="data-instalacao">Data de Instalação</label>
-            <input type="date" name="data-instalacao" id="dt1" required>
+            <label for="dt1">Data de Instalação</label>
+            <input type="date" name="dt1" id="dt1" required>
 
             <label for="">Quais recursos você achou úteis no produto?</label>
             <p>(Marque todos que se aplicam)</p>
@@ -75,10 +78,10 @@
                 </div>
             </div>
 
-            <label for="">Avaliação Escrita <span class="optional">(Optional)</span></label>
-            <textarea name="av1" id="av1"></textarea>
+            <label for="avl1">Avaliação Escrita <span class="optional">(Optional)</span></label>
+            <textarea name="avl1" id="avl1"></textarea>
 
-            <label for="">Nome do Usuário <span class="optional">(Optional)</span></label>
+            <label for="n1">Nome do Usuário <span class="optional">(Optional)</span></label>
             <input type="text" name="n1" id="n1">
 
             <button type="submit">Publicar Avaliação</button>
