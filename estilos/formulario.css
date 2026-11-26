@@ -29,7 +29,6 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
-    margin: 15px 0;
 
 }
 
@@ -37,7 +36,7 @@ form {
     display: grid;
     gap: 5px;
     width: 400px;
-    margin: 0 auto;
+    margin: 10px auto;
     padding: 1rem;
     border: 1px solid rgb(0 0 0 / 0.1);
     border-radius: 0.5rem;
